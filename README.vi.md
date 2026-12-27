@@ -15,13 +15,9 @@ Yêu cầu: PHP 8.2+, Laravel 10, 11 hoặc 12 (khuyên dùng Laravel 12: bản 
 | `HiTechCloud\Laravel\Core\Http\WebhookMiddleware` | Xác minh chữ ký webhook trên body thô; sai thì trả 401 JSON; sự kiện đã giải mã nằm ở `$request->attributes->get('hitechcloud_webhook')` |
 | `hitechcloud:about` | Liệt kê các gói HiTechCloud đã cài |
 
-## Cài đặt (khi gói chưa lên Packagist)
+## Cài đặt
 
-```json
-"repositories": [
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
-]
-```
+Từ [Packagist](https://packagist.org/packages/hitechcloud/laravel-core):
 
 ```bash
 composer require hitechcloud/laravel-core:^0.1

@@ -15,13 +15,9 @@ Requirements: PHP 8.2+, Laravel 10, 11 or 12 (Laravel 12 recommended: 10 and 11 
 | `HiTechCloud\Laravel\Core\Http\WebhookMiddleware` | Verifies the webhook signature over the raw body; 401 JSON on failure; decoded event in `$request->attributes->get('hitechcloud_webhook')` |
 | `hitechcloud:about` | Lists the installed HiTechCloud packages |
 
-## Installation (until the package is on Packagist)
+## Installation
 
-```json
-"repositories": [
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
-]
-```
+From [Packagist](https://packagist.org/packages/hitechcloud/laravel-core):
 
 ```bash
 composer require hitechcloud/laravel-core:^0.1
