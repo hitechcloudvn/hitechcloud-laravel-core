@@ -4,7 +4,7 @@
 
 Nền dùng chung cho các gói Laravel của HiTechCloud (`hitechcloud/<sản-phẩm>-laravel`). Ứng dụng thường không cài trực tiếp: mỗi gói sản phẩm tự kéo gói này.
 
-Yêu cầu: PHP 8.2+, Laravel 10, 11 hoặc 12.
+Yêu cầu: PHP 8.2+, Laravel 10, 11 hoặc 12 (khuyên dùng Laravel 12: bản 10 và 11 đã hết hỗ trợ, còn cảnh báo bảo mật chưa vá nên Composer chặn cài trừ khi bạn cho phép).
 
 ## Thành phần
 
