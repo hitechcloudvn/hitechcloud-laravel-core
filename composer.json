@@ -1,0 +1,48 @@
+{
+    "name": "hitechcloud/laravel-core",
+    "description": "Shared Laravel foundation for HiTechCloud SDK packages: service provider base, configuration helpers and webhook verification middleware",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["hitechcloud", "laravel", "sdk", "webhook"],
+    "homepage": "https://developers.hitechcloud.vn/sdk",
+    "authors": [
+        {"name": "HiTechCloud", "email": "support@hitechcloud.vn"}
+    ],
+    "support": {
+        "issues": "https://github.com/hitechcloudvn/hitechcloud-laravel-core/issues",
+        "source": "https://github.com/hitechcloudvn/hitechcloud-laravel-core",
+        "docs": "https://developers.hitechcloud.vn/sdk"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0",
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Core\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Core\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HiTechCloud\\Laravel\\Core\\CoreServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
