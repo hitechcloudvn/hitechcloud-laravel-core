@@ -4,7 +4,7 @@
 
 Shared foundation for the HiTechCloud Laravel packages (`hitechcloud/<product>-laravel`). Applications normally do not install it directly: each product package requires it.
 
-Requirements: PHP 8.2+, Laravel 10, 11 or 12.
+Requirements: PHP 8.2+, Laravel 10, 11 or 12 (Laravel 12 recommended: 10 and 11 are end-of-life and have unpatched security advisories, so Composer blocks them unless you allow it).
 
 ## What it provides
 
